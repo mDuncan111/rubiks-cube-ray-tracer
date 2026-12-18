@@ -1,0 +1,15 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Generated render files
+*.ppm
+*.pfm
+
+# Render logs
+*.log
+*_log.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db

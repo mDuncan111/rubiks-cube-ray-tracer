@@ -1,8 +1,17 @@
-# Build directories
-build/
-cmake-build-*/
+# CMake build output
+/build/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
 
-# Generated render files
+# Compiled binaries and intermediate files
+*.exe
+*.dll
+*.o
+*.a
+
+# Generated render output
 *.ppm
 *.pfm
 
